@@ -4,8 +4,8 @@
 import { oneAction, twoAction } from 'pkgA';
 import { threeAction } from './index';
 
-console.log('pkgB says Hello');
+console.log('pkgB-run2 says Hello');
 threeAction();
 oneAction();
 twoAction();
-console.log('pkgB says Bye');
+console.log('pkgB-run2 says Bye');
