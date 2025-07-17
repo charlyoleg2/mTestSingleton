@@ -4,11 +4,13 @@ class MySingleton {
 	static instance: MySingleton;
 	static oneList: string[];
 	constructor() {
+		console.log('dbg007: MySingleton constructor start');
 		if (MySingleton.instance) {
 			return MySingleton.instance;
 		}
 		MySingleton.instance = this;
 		MySingleton.oneList = [];
+		console.log('dbg013: MySingleton constructor end');
 	}
 	addElem(iWord: string) {
 		MySingleton.oneList.push(iWord);

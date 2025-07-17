@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// index.ts
+// run.ts
 
 import { oneAction, twoAction } from 'pkgA';
 import { threeAction } from './index';
