@@ -1,0 +1,39 @@
+{
+	"name": "mTestSingleton",
+	"version": "0.1.1",
+	"description": "The mono-repo for testing the singleton pattern",
+	"private": true,
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/charlyoleg2/mTestSingleton.git"
+	},
+	"homepage": "https://charlyoleg2.github.io/mTestSingleton/",
+	"author": "charlyoleg",
+	"license": "ISC",
+	"keywords": [
+		"singleton",
+		"pattern"
+	],
+	"type": "module",
+	"workspaces": [
+		"pkg/*"
+	],
+	"scripts": {
+		"pkgA:ci": "npm -w pkgA run ci",
+		"pkgA:run": "npm -w pkgA run run",
+		"pkgA:clean": "npm -w pkgA run clean",
+		"pkgA:version": "npm -w pkgA version patch",
+		"pkgA:publish": "npm -w pkgA publish --provenance",
+		"ci": "run-s pkgA:ci",
+		"clean-root": "rimraf tmp output output2",
+		"clean-pkg": "run-s pkgA:clean",
+		"clean": "run-s clean-root clean-pkg",
+		"run": "run-s pkgA:run",
+		"versions": "run-s pkgA:version",
+		"ls-workspaces": "npm -ws exec -c pwd"
+	},
+	"devDependencies": {
+		"npm-run-all2": "^8.0.4",
+		"rimraf": "^6.0.1"
+	}
+}
