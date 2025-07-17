@@ -28,7 +28,9 @@
 		"clean-root": "rimraf tmp output output2",
 		"clean-pkg": "run-s pkgA:clean",
 		"clean": "run-s clean-root clean-pkg",
-		"run": "run-s pkgA:run",
+		"runA": "run-s pkgA:run",
+		"runB": "run-s pkgB:run",
+		"run": "run-s runA runB",
 		"versions": "run-s pkgA:version",
 		"ls-workspaces": "npm -ws exec -c pwd"
 	},

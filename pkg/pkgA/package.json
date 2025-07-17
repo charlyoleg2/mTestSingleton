@@ -1,7 +1,7 @@
 {
 	"name": "pkgA",
 	"version": "0.1.1",
-	"description": "Testing singletong within one package",
+	"description": "Testing singleton within one package",
 	"private": false,
 	"repository": {
 		"type": "git",
