@@ -8,5 +8,5 @@ import { rawActionC } from './index';
 console.log('pkgC-run says Hello');
 rawAction('one');
 rawActionB('two');
-rawActionB('three');
+rawActionC('three');
 console.log('pkgC-run says Bye');

@@ -12,5 +12,4 @@ function rawActionB(iWord: string) {
 	rawAction(`pkgB: ${iWord}`);
 }
 
-
 export { threeAction, rawActionB };

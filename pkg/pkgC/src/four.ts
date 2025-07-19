@@ -1,7 +1,7 @@
 // fourth.ts
 
 import type { MySingleton } from 'pkgA';
-import { subFourAction, mSing } from 'pkgA';
+import { subFourAction, rawAction, mSing } from 'pkgA';
 
 function fourAction(iSing: MySingleton) {
 	//iSing.addElem('sun');
