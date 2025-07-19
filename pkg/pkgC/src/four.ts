@@ -14,4 +14,8 @@ function fourAction2() {
 	fourAction(mSing);
 }
 
-export { fourAction, fourAction2 };
+function rawActionC(iWord: string) {
+	rawAction(`pkgC: ${iWord}`);
+}
+
+export { fourAction, fourAction2, rawActionC };

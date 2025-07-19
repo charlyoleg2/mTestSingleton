@@ -1,11 +1,10 @@
 #!/usr/bin/env node
 // run.ts
 
-import { oneAction, twoAction } from 'pkgA';
-import { threeAction } from './index';
+import { rawAction } from 'pkgA';
+import { rawActionB } from './index';
 
 console.log('pkgB-run says Hello');
-oneAction();
-twoAction();
-threeAction();
+rawAction('one');
+rawActionB('two');
 console.log('pkgB-run says Bye');

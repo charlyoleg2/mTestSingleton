@@ -1,6 +1,6 @@
 // three.ts
 
-import { mSing } from 'pkgA';
+import { mSing, rawAction } from 'pkgA';
 
 function threeAction() {
 	mSing.addElem('white');
@@ -8,4 +8,9 @@ function threeAction() {
 	mSing.listElem();
 }
 
-export { threeAction };
+function rawActionB(iWord: string) {
+	rawAction(`pkgB: ${iWord}`);
+}
+
+
+export { threeAction, rawActionB };

@@ -8,4 +8,9 @@ function oneAction() {
 	mSing.listElem();
 }
 
-export { oneAction };
+function rawAction(iWord: string) {
+	mSing.addElem(iWord);
+	mSing.listElem();
+}
+
+export { oneAction, rawAction };
