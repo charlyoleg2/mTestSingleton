@@ -1,11 +1,9 @@
 #!/usr/bin/env node
 // index.ts
 
-//import { oneAction } from './one';
-//import { twoAction } from './two';
-import { oneAction, twoAction } from './index';
+import { rawAction } from './index';
 
 console.log('pkgA says Hello');
-oneAction();
-twoAction();
+rawAction('one-1');
+rawAction('one-2');
 console.log('pkgA says Bye');
