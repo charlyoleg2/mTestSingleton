@@ -29,7 +29,7 @@
 	],
 	"tsup": {
 		"entry": [
-			"src/run.ts",
+			"src/run.ts"
 		],
 		"format": "esm",
 		"splitting": false,
