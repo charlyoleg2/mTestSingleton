@@ -1,7 +1,7 @@
 // fourth.ts
 
 import type { MySingleton } from 'pkgA';
-import { subFourAction } from 'pkgA';
+import { subFourAction, mSing } from 'pkgA';
 
 function fourAction(iSing: MySingleton) {
 	//iSing.addElem('sun');
@@ -10,4 +10,8 @@ function fourAction(iSing: MySingleton) {
 	subFourAction('sand', iSing);
 }
 
-export { fourAction };
+function fourAction2() {
+	fourAction(mSing);
+}
+
+export { fourAction, fourAction2 };
