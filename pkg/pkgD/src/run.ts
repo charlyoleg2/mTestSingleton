@@ -1,3 +1,4 @@
+#!/usr/bin/env node
 // run.ts
 
 import { fourAction } from 'pkgC';
