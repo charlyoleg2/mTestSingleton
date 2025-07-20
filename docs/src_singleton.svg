@@ -1,0 +1,159 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="600"
+   height="3000"
+   viewBox="0 0 158.75 793.75"
+   version="1.1"
+   id="svg1"
+   inkscape:version="1.4.2 (1:1.4.2+202505120737+ebf0e940d0)"
+   sodipodi:docname="src_singleton.svg"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:document-units="px"
+     inkscape:zoom="0.78484147"
+     inkscape:cx="396.25837"
+     inkscape:cy="561.25984"
+     inkscape:window-width="1854"
+     inkscape:window-height="1131"
+     inkscape:window-x="0"
+     inkscape:window-y="0"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="layer1" />
+  <defs
+     id="defs1">
+    <rect
+       x="155.4454"
+       y="453.59479"
+       width="234.44225"
+       height="77.722696"
+       id="rect7" />
+    <rect
+       x="267.56996"
+       y="286.6821"
+       width="100.65727"
+       height="33.127709"
+       id="rect5" />
+    <rect
+       x="166.91269"
+       y="276.48896"
+       width="93.012414"
+       height="36.950137"
+       id="rect4" />
+    <rect
+       x="129.96255"
+       y="225.52325"
+       width="157.99369"
+       height="67.529561"
+       id="rect3" />
+    <rect
+       x="126.14012"
+       y="161.81612"
+       width="124.86598"
+       height="50.965706"
+       id="rect2" />
+    <rect
+       x="22.934568"
+       y="14.015569"
+       width="215.33011"
+       height="47.143278"
+       id="rect1" />
+  </defs>
+  <g
+     inkscape:label="Layer 1"
+     inkscape:groupmode="layer"
+     id="layer1">
+    <rect
+       style="fill:#fff6d5;stroke:#d4aa00;stroke-width:0.264583;stroke-linejoin:round"
+       id="rect6-3-3"
+       width="64.72644"
+       height="36.745743"
+       x="27.095905"
+       y="47.558662" />
+    <rect
+       style="fill:#e3f4d7;stroke:#5aa02c;stroke-width:0.264583;stroke-linejoin:round"
+       id="rect6-3-1"
+       width="18.541428"
+       height="7.4165721"
+       x="67.959587"
+       y="72.176445" />
+    <rect
+       style="fill:#e3f4d7;stroke:#5aa02c;stroke-width:0.264583;stroke-linejoin:round"
+       id="rect6-3"
+       width="18.541428"
+       height="7.4165721"
+       x="42.482937"
+       y="71.839325" />
+    <rect
+       style="fill:#e3f4d7;stroke:#5aa02c;stroke-width:0.264583;stroke-linejoin:round"
+       id="rect6"
+       width="43.150963"
+       height="7.4165721"
+       x="30.967773"
+       y="58.176159" />
+    <text
+       xml:space="preserve"
+       transform="scale(0.26458333)"
+       id="text1"
+       style="font-size:16px;line-height:normal;font-family:'Liberation Mono';-inkscape-font-specification:'Liberation Mono';text-decoration-color:#000000;white-space:pre;shape-inside:url(#rect1);display:inline;fill:#000000;stroke-width:1;-inkscape-stroke:none;stop-color:#000000"><tspan
+         x="22.933594"
+         y="28.252066"
+         id="tspan6">src_singleton.svg</tspan></text>
+    <text
+       xml:space="preserve"
+       transform="matrix(0.26458333,0,0,0.26458333,-4.045403,5.3938706)"
+       id="text2"
+       style="font-size:16px;line-height:normal;font-family:'Liberation Mono';-inkscape-font-specification:'Liberation Mono';text-decoration-color:#000000;white-space:pre;shape-inside:url(#rect2);fill:#000000;stroke-width:1;-inkscape-stroke:none;stop-color:#000000"><tspan
+         x="126.14062"
+         y="176.05285"
+         id="tspan8">pkgA</tspan></text>
+    <text
+       xml:space="preserve"
+       transform="scale(0.26458333)"
+       id="text3"
+       style="font-size:16px;line-height:normal;font-family:'Liberation Mono';-inkscape-font-specification:'Liberation Mono';text-decoration-color:#000000;white-space:pre;shape-inside:url(#rect3);fill:#000000;stroke-width:1;-inkscape-stroke:none;stop-color:#000000"><tspan
+         x="129.96289"
+         y="239.75988"
+         id="tspan9">mySingleton.js</tspan></text>
+    <text
+       xml:space="preserve"
+       transform="scale(0.26458333)"
+       id="text4"
+       style="font-size:16px;line-height:normal;font-family:'Liberation Mono';-inkscape-font-specification:'Liberation Mono';text-decoration-color:#000000;white-space:pre;shape-inside:url(#rect4);fill:#000000;stroke-width:1;-inkscape-stroke:none;stop-color:#000000"><tspan
+         x="166.91211"
+         y="290.72472"
+         id="tspan10">one.js</tspan></text>
+    <text
+       xml:space="preserve"
+       transform="matrix(0.26458333,0,0,0.26458333,-1.3484677,-2.3598184)"
+       id="text5"
+       style="font-size:16px;line-height:normal;font-family:'Liberation Mono';-inkscape-font-specification:'Liberation Mono';text-decoration-color:#000000;white-space:pre;shape-inside:url(#rect5);fill:#000000;stroke-width:1;-inkscape-stroke:none;stop-color:#000000"><tspan
+         x="267.57031"
+         y="300.91808"
+         id="tspan11">two.js</tspan></text>
+    <text
+       xml:space="preserve"
+       transform="matrix(0.26458333,0,0,0.26458333,55.961407,-59.332577)"
+       id="text6"
+       style="font-size:16px;line-height:normal;font-family:'Liberation Mono';-inkscape-font-specification:'Liberation Mono';text-decoration-color:#000000;white-space:pre;shape-inside:url(#rect7);fill:#000000;stroke-width:1;-inkscape-stroke:none;stop-color:#000000"><tspan
+         x="155.44531"
+         y="467.83214"
+         id="tspan12">use case: 1 package
+</tspan><tspan
+         x="155.44531"
+         y="487.83214"
+         id="tspan13">singleton works!</tspan></text>
+  </g>
+</svg>
