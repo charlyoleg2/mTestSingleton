@@ -46,7 +46,7 @@
 		"ls-workspaces": "npm -ws exec -c pwd"
 	},
 	"devDependencies": {
-		"npm-run-all2": "^8.0.4",
+		"npm-run-all2": "^9.1.0",
 		"rimraf": "^6.1.4"
 	}
 }
